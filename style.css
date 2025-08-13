@@ -1,0 +1,178 @@
+/* Reset & base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Poppins, sans-serif;
+}
+
+body {
+  height: 100vh;
+  width: 100vw;
+  padding: 50px 5%;
+  background: url("Bg.png") no-repeat center / cover;
+}
+
+.container {
+  height: 100%;
+  position: relative;
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  border-radius: 30px;
+  overflow: hidden;
+  backdrop-filter: blur(30px);
+}
+
+/* Header */
+header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 25px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 100;
+  gap: 20px;
+}
+
+.logo {
+  font-size: 25px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.navbar a {
+  font-size: 18px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  margin-left: 35px;
+  border-bottom: 2px solid transparent;
+  transition: 0.5s;
+  white-space: nowrap;
+}
+
+.navbar a:hover,
+.navbar a.active {
+  border-color: #fff;
+}
+
+/* Login form in header */
+.login-form {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: nowrap;
+}
+
+.login-form input[type="text"],
+.login-form input[type="password"] {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: none;
+  font-size: 14px;
+  outline: none;
+  min-width: 120px;
+}
+
+.login-form button {
+  padding: 6px 15px;
+  border: none;
+  border-radius: 6px;
+  background-color: #fff;
+  color: purple;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 0 10px #fff;
+  transition: background-color 0.3s ease;
+}
+
+.login-form button:hover {
+  background-color: #d6c3f9;
+}
+
+/* Home section */
+.home {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 5% 0;
+  color: #fff;
+  gap: 50px;
+  height: 100%;
+}
+
+.home-detail h1 {
+  font-size: 55px;
+  line-height: 1;
+}
+
+.home-detail h2 {
+  font-size: 33px;
+  margin-bottom: 15px;
+}
+
+.home-img {
+  padding-left: 100px;
+}
+
+.home-detail p {
+  max-width: 500px;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+/* Buttons and social icons */
+.do-socl {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #fff;
+  color: purple;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 600;
+  box-shadow: 0 0 10px #fff;
+}
+
+.socil-icones a {
+  color: #fff;
+  font-size: 24px;
+  margin-left: 10px;
+  transition: 0.3s;
+  text-decoration: none;
+}
+
+.socil-icones a:hover {
+  color: blue;
+}
+
+/* Image style */
+img {
+  height: 300px;
+  width: 300px;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  box-shadow: 0 0 10px #fff;
+}
+
+p {
+  margin-top: 20px;
+}
+
+/* Footer */
+footer {
+  margin-top: 20px;
+  color: #fff;
+  text-align: center;
+  font-size: 14px;
+}

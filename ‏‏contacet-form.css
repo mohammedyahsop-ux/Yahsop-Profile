@@ -1,0 +1,140 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Poppins, sans-serif;
+}
+
+body {
+  height: 100vh;
+  width: 100vw;
+  padding: 50px 5%;
+  background: url("Bg.png") no-repeat center / cover;
+}
+
+main {
+  padding: 2rem;
+  max-width: 800px;
+  margin-top: 100px;
+  margin-left: 230px;
+}
+
+h2 {
+  text-align: center;
+  color: #ffffff;
+}
+
+header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 25px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 100;
+}
+
+input,
+textarea {
+  width: 92%;
+  padding: 10px;
+  margin-bottom: 10px;
+  background-color: rgba(255, 255, 255, 0);
+  border: 1px solid #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #fff;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  color: #fff;
+}
+
+button {
+  width: 92%;
+  padding: 0.5rem;
+  margin: 0.5rem 0;
+  background-color:#fff;
+  color: #333;
+  font-weight: bold;
+  font-size: 1rem;
+  border: none;
+  border-radius: 5px;
+  box-shadow: 0 0 10px #fff;
+  cursor: pointer;
+  transition: 0.75s;
+}
+
+button:hover {
+  background-color:plum;
+  color:#fff;
+  box-shadow: border-box 10px #fff;
+}
+
+form{
+  padding-left:40px;
+}
+
+.logo {
+  font-size: 25px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.navbar a {
+  font-size: 18px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  margin-left: 35px;
+  border-bottom: 2px solid transparent;
+  transition: 0.5s;
+}
+
+.navbar a:hover,
+.navbar a.active {
+  border-color: #fff;
+}
+
+
+.do-socl {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.socil-icones a {
+  font-size: 24px;
+  color: #fff;
+  margin-left: 10px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.socil-icones a:hover {
+  color: blue;
+}
+
+.container {
+  height: 100%;
+  position: relative;
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  border-radius: 30px;
+  overflow: hidden;
+  backdrop-filter: blur(30px);
+}
+
+.container-2 {
+  display: block;
+  align-items: center;
+  padding: 20px;
+  border: solid 2px #fff;
+  border-radius: 12px;
+  font-family: sans-serif;
+  box-shadow: 0 0 10px #fff;
+}
